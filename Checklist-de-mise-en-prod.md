@@ -1,0 +1,8 @@
+- s'assurer que le fichier kionova.php est à jour
+- récupérer le code dans le répertoire ~/ikurso/ avec un git pull
+- mettre à jour le sql de la base à partir du changelog.sql
+- copier les fichiers depuis ~/ikurso vers /arthur/sites/ikurso (avec un cp -R)
+- déplacer les issues non faite vers le milestone suivant (ou vers le backlog)
+- faire des vérifications minimales (création d'un compte, remplissage d'une leçon, donner un correcteur, indiquer que l'élève a terminé le cours) (à remplacer par le lancement des tests fonctionnels en prod ?)
+- générer une release dans github (code, release, draft new release)
+- Faire un mail aux correcteurs pour leur parler des nouveautés.
